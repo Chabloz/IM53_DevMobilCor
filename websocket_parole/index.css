@@ -1,0 +1,56 @@
+body {
+  font-family: sans-serif;
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 0 16px;
+}
+
+button {
+  padding: 8px 14px;
+  margin-right: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: none;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+#speaker {
+  margin-top: 24px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+#speakers-list {
+  margin-top: 12px;
+}
+
+#speakers-list p {
+  margin: 0;
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.myself::before {
+  content: "You → ";
+  font-weight: 600;
+}
+
+.me {
+  margin: 24px 0;
+  font-size: 13px;
+  color: #666;
+}
+
+#me {
+  color: #333;
+  font-family: monospace;
+  margin-left: 4px;
+}
